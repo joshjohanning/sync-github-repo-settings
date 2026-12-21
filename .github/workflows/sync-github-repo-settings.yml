@@ -69,7 +69,7 @@ jobs:
       - name: Update Repository Settings
         id: update-repo-settings
         # Requires the label-sync release; do not fall back to an older v2.
-        uses: joshjohanning/bulk-github-repo-settings-sync-action@v2.17.0
+        uses: joshjohanning/bulk-github-repo-settings-sync-action@v2.17.1
         with:
           github-token: ${{ steps.app-token.outputs.token }}
           repositories-file: 'repos.yml'
